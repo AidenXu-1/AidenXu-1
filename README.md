@@ -46,6 +46,11 @@
       <td>「小红书配图」。把主题、文章或口播稿制作成小红书封面与组图，支持六种内置视觉风格和自定义参考图。</td>
       <td nowrap><a href="https://github.com/AidenXu-1/museframe-skill">获取 Skill</a></td>
     </tr>
+    <tr>
+      <td nowrap><strong><a href="https://github.com/AidenXu-1/koubo-cut">koubo-cut</a></strong></td>
+      <td>「口播剪辑」。把口播、直播回放和访谈剪成带中英字幕的短片。支持剪映草稿和 Remotion，粗剪和精剪都能先看再改。</td>
+      <td nowrap><a href="https://github.com/AidenXu-1/koubo-cut">获取 Skill</a></td>
+    </tr>
   </tbody>
 </table>
 
