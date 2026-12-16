@@ -99,9 +99,9 @@
   </thead>
   <tbody>
     <tr>
-      <td nowrap><strong><a href="https://github.com/AidenXu-1/html-deck-studio">SlideCraft</a></strong></td>
+      <td nowrap><strong><a href="https://github.com/AidenXu-1/slidecraft">SlideCraft</a></strong></td>
       <td>把讲稿、图片和数据做成纸白 16:9 HTML 演示。自动选版，支持图表、流程与音视频，成品可离线播放。</td>
-      <td nowrap><a href="https://github.com/AidenXu-1/html-deck-studio/releases/latest">获取 Skill</a></td>
+      <td nowrap><a href="https://github.com/AidenXu-1/slidecraft/releases/latest">获取 Skill</a></td>
     </tr>
   </tbody>
 </table>
