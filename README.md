@@ -16,27 +16,27 @@
   </thead>
   <tbody>
     <tr>
-      <td nowrap><a href="https://github.com/AidenXu-1/Lulu"><img src="assets/products/lulu.png" width="28" height="28" align="absmiddle" alt=""> <strong>Lulu</strong></a></td>
+      <td nowrap><a href="https://github.com/AidenXu-1/Lulu"><img src="assets/products/lulu.png" width="28" height="28" align="absmiddle" alt=""> &nbsp;<strong>Lulu</strong></a></td>
       <td>本地转录、内容采集与创作资料管理</td>
       <td><a href="https://github.com/AidenXu-1/Lulu">查看项目</a> · <a href="https://github.com/AidenXu-1/Lulu/releases/latest">下载最新版</a></td>
     </tr>
     <tr>
-      <td nowrap><a href="https://github.com/AidenXu-1/SkillBox"><img src="assets/products/skillbox.png" width="28" height="28" align="absmiddle" alt=""> <strong>SkillBox</strong></a></td>
+      <td nowrap><a href="https://github.com/AidenXu-1/SkillBox"><img src="assets/products/skillbox.png" width="28" height="28" align="absmiddle" alt=""> &nbsp;<strong>SkillBox</strong></a></td>
       <td>在 macOS 上统一管理 Agent Skills，安装前可以预览，操作可以撤销</td>
       <td><a href="https://github.com/AidenXu-1/SkillBox">查看项目</a> · <a href="https://github.com/AidenXu-1/SkillBox/releases/latest">下载最新版</a></td>
     </tr>
     <tr>
-      <td nowrap><a href="https://github.com/AidenXu-1/Zhenji"><img src="https://raw.githubusercontent.com/AidenXu-1/Zhenji/main/assets/zhenji-app-icon.png" width="28" height="28" align="absmiddle" alt=""> <strong>帧集</strong></a></td>
+      <td nowrap><a href="https://github.com/AidenXu-1/Zhenji"><img src="https://raw.githubusercontent.com/AidenXu-1/Zhenji/main/assets/zhenji-app-icon.png" width="28" height="28" align="absmiddle" alt=""> &nbsp;<strong>帧集</strong></a></td>
       <td>在 Mac 上给截图取字、翻译，录制带讲解的演示，把多张素材一起拖进文档</td>
       <td><a href="https://github.com/AidenXu-1/Zhenji">查看项目</a> · <a href="https://github.com/AidenXu-1/Zhenji/releases/latest">下载最新版</a></td>
     </tr>
     <tr>
-      <td nowrap><a href="https://github.com/AidenXu-1/Xianwaiwu"><img src="assets/products/xianwaiwu.png" width="28" height="28" align="absmiddle" alt=""> <strong>弦外屋</strong></a></td>
+      <td nowrap><a href="https://github.com/AidenXu-1/Xianwaiwu"><img src="assets/products/xianwaiwu.png" width="28" height="28" align="absmiddle" alt=""> &nbsp;<strong>弦外屋</strong></a></td>
       <td>在 Mac 本地分离音轨，跟着歌词练唱，生成可校正的吉他和弦弹唱谱</td>
       <td><a href="https://github.com/AidenXu-1/Xianwaiwu">查看项目</a> · <a href="https://github.com/AidenXu-1/Xianwaiwu/releases/latest">下载最新版</a></td>
     </tr>
     <tr>
-      <td nowrap><a href="https://github.com/AidenXu-1/ZJ-clipper"><img src="assets/products/zhaoji-clipper.png" width="28" height="28" align="absmiddle" alt=""> <strong>兆基 Clipper</strong></a></td>
+      <td nowrap><a href="https://github.com/AidenXu-1/ZJ-clipper"><img src="assets/products/zhaoji-clipper.png" width="28" height="28" align="absmiddle" alt=""> &nbsp;<strong>兆基 Clipper</strong></a></td>
       <td>准确抓取网页内容，并以 Markdown 保存到 Obsidian</td>
       <td><a href="https://github.com/AidenXu-1/ZJ-clipper">查看项目</a> · <a href="https://github.com/AidenXu-1/ZJ-clipper/releases/latest">下载最新版</a></td>
     </tr>
@@ -46,7 +46,7 @@
       <td><a href="https://github.com/AidenXu-1/zj-html-studio">查看项目</a> · <a href="https://github.com/AidenXu-1/zj-html-studio/releases/latest">下载最新版</a></td>
     </tr>
     <tr>
-      <td nowrap><a href="https://github.com/AidenXu-1/douyin-profile-simulator"><img src="assets/products/douyin-profile-simulator.png" width="28" height="28" align="absmiddle" alt=""> <strong>抖音主页设置模拟器</strong></a></td>
+      <td nowrap><a href="https://github.com/AidenXu-1/douyin-profile-simulator"><img src="assets/products/douyin-profile-simulator.png" width="28" height="28" align="absmiddle" alt=""> &nbsp;<strong>抖音主页设置模拟器</strong></a></td>
       <td>编辑资料、裁切头像和封面，实时预览抖音手机端主页</td>
       <td><a href="https://aidenxu-1.github.io/douyin-profile-simulator/">在线使用</a> · <a href="https://github.com/AidenXu-1/douyin-profile-simulator/releases/latest/download/douyin-profile-simulator.html">下载 HTML</a></td>
     </tr>
