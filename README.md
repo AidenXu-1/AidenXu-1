@@ -42,7 +42,7 @@
     </tr>
     <tr>
       <td nowrap><strong><a href="https://github.com/AidenXu-1/zj-html-studio">ZJ HTML Studio</a></strong></td>
-      <td>在 Obsidian 中安全预览本地 HTML</td>
+      <td>在Obsidian中实现HTML演示文档的开发、预览和讲解</td>
       <td><a href="https://github.com/AidenXu-1/zj-html-studio">查看项目</a> · <a href="https://github.com/AidenXu-1/zj-html-studio/releases/latest">下载最新版</a></td>
     </tr>
     <tr>
